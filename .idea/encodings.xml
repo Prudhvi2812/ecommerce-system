@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/dashboard-aggregator1/dashboard-aggregator1/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/delivery-service1/delivery-service1/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/order-service1/order-service1/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/payment-service1/payment-service1/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/user-service1/user-service1/src/main/java" charset="UTF-8" />
+  </component>
+</project>

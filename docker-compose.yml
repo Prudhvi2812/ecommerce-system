@@ -1,0 +1,27 @@
+services:
+  dashboard-aggregator1:
+    build: ./dashboard-aggregator1/dashboard-aggregator1
+    ports:
+      - 8080:8080
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+
+  delivery-service1:
+    build: ./delivery-service1/delivery-service1
+    ports:
+      - 8081:8081
+
+  order-service1:
+    build: ./order-service1/order-service1
+    ports:
+      - 8082:8082
+
+  payment-service1:
+    build: ./payment-service1/payment-service1
+    ports:
+      - 8083:8083
+
+  user-service1:
+    build: ./user-service1/user-service1
+    ports:
+      - 8084:8084
